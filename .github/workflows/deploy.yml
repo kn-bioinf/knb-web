@@ -33,4 +33,4 @@ jobs:
     - name: Deploy with rsync
       # Klucz na serwerze jest ograniczony do rrsync -wo ~/knbioinf.mimuw.edu.pl,
       # więc cel jest pusty (= katalog strony). Bez tego ograniczenia pusty cel to cały home.
-      run: rsync -avz --delete ./public/ ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:
+      run: rsync -avz --delete ./public/ ${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:.
